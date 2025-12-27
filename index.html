@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miyu | Dreamy Handmade Goods</title>
+    <style>
+        /* IMPORTING THE GOOD FONTS */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap');
+
+        :root {
+            --pink: #F9A8D4;
+            --purple: #C084FC;
+            --white: #FDFDFD;
+            --text-dark: #4A4A4A;
+            --glass: rgba(255, 255, 255, 0.85);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--pink), var(--purple));
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* CONTAINER - The "Glass" Look */
+        .container {
+            max-width: 900px;
+            width: 90%;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        /* HEADER & LOGO */
+        header {
+            margin-bottom: 40px;
+        }
+
+        h1.logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            background: -webkit-linear-gradient(45deg, #d946ef, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            margin: 0 15px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #d946ef;
+        }
+
+        /* HERO SECTION */
+        .hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn-main {
+            display: inline-block;
+            background: linear-gradient(90deg, #F9A8D4, #C084FC);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            box-shadow: 0 4px 15px rgba(192, 132, 252, 0.4);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-main:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(192, 132, 252, 0.6);
+        }
+
+        /* PRODUCTS PREVIEW */
+        .featured {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .featured h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .placeholder-img {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(to top, #fce7f3, #f3e8ff);
+            border-radius: 10px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #a855f7;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .product-card h4 {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        .product-card span {
+            color: #d946ef;
+            font-weight: bold;
+        }
+
+        /* ABOUT & FOOTER */
+        .about {
+            margin-top: 60px;
+            background: #fff;
+            padding: 40px;
+            border-radius: 15px;
+        }
+        
+        footer {
+            margin-top: auto;
+            padding: 20px;
+            color: white;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1 class="logo">Miyu</h1>
+            <nav>
+                <a href="#">Shop</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h2>Soft. Dreamy. Handmade.</h2>
+            <p>Welcome to Miyu. A collection of pastel aesthetics designed to bring a little magic to your everyday life.</p>
+            <a href="https://etsy.com" class="btn-main">Visit the Etsy Shop ✨</a>
+        </section>
+
+        <!-- Featured Section -->
+        <section class="featured">
+            <h3>Latest Collections</h3>
+            <div class="gallery">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="placeholder-img">Image Here</div>
+                    <h4>Dreamy Tote Bag</h4>
+                    <span>$25.00</span>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="placeholder-img">Image Here</div>
+                    <h4>Pastel Sticker Set</h4>
+                    <span>$12.00</span>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="placeholder-img">Image Here</div>
+                    <h4>Kawaii Keychain</h4>
+                    <span>$15.00</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Blurb -->
+        <section class="about">
+            <h3 style="font-family: 'Playfair Display', serif; margin-bottom: 10px;">About Miyu</h3>
+            <p style="color: #666; line-height: 1.6;">
+                Miyu isn't just a shop; it's a mood. We specialize in cute, elegant accessories inspired by soft sunsets and dreamy vibes. Every item is handmade with love and packed with pink packaging peanuts.
+            </p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Miyu Shop. Designed by the cool twin.</p>
+    </footer>
+
+</body>
+</html>
